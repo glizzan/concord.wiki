@@ -3,7 +3,7 @@
 ### Milestones
 
 * [Improve UX for Concord-specific features (roles, permissions, conditions, etc)](https://github.com/glizzan/glizzan-concord/milestone/1)
-* [Create templating system](https://github.com/glizzan/glizzan-concord/milestone/2)
+* ~~[Create templating system](https://github.com/glizzan/glizzan-concord/milestone/2)~~
 * [Create basic accounts](https://github.com/glizzan/glizzan-concord/milestone/3)
 * [Create basic comments](https://github.com/glizzan/glizzan-concord/milestone/4)
 * [Add basic integrations](https://github.com/glizzan/glizzan-concord/milestone/5)
