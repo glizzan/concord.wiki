@@ -12,7 +12,6 @@
 
 * ~~[Extend permissions system to include "read" / "view" permissions](https://github.com/glizzan/glizzan-concord/issues/14)~~
 * [Important permissions update](https://github.com/glizzan/glizzan-concord/issues/19)
-* [Handle dependencies upon deletion](https://github.com/glizzan/glizzan-concord/issues/15)
 * [Add forum and post resources](https://github.com/glizzan/glizzan-concord/issues/12)
 * [Add policies resources](https://github.com/glizzan/glizzan-concord/issues/13)
 
