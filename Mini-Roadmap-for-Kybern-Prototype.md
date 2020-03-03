@@ -13,3 +13,5 @@ Here's the plan for getting the site up and running:
 - add forum and post resources
 - add template library
 - put the site on Heroku
+
+Some of the additions/implementations will be in kybern, some will be in concord.
