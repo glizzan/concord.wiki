@@ -4,7 +4,7 @@ _Note: this page overlaps with the [Technical Roadmap](https://github.com/glizza
 
 Here's the plan for getting the site up and running:
 
-- create a new repository with concord as a dependency
+- ~~create a new repository with concord as a dependency~~
 - create basic accounts so people can actually sign up
 - design better UX base for core governance functions like changing permissions, roles, owners, etc
 - implement this UX
