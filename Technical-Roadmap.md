@@ -14,10 +14,10 @@
 * [Important permissions update](https://github.com/glizzan/glizzan-concord/issues/19)
 * [Add forum and post resources](https://github.com/glizzan/glizzan-concord/issues/12)
 * [Add policies resources](https://github.com/glizzan/glizzan-concord/issues/13)
+* [Update roles](https://github.com/glizzan/glizzan-concord/issues/21)
 
 ### Other 
 
-* Get forums up and running again, rename to the new governance platform, and map out roadmap for it in that project's repo
 * Misc technical debt:
   * refactor out forms (might want to delete it entirely, leaving a link to it in version control, or put it in another branch and then delete it)
   * fix git history to get rid of the 600,000 additions (largely here but maybe elsewhere)
