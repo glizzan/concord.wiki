@@ -11,4 +11,4 @@
 
 * social media websites (Twitter, Facebook, maybe Mastodon)
 * collaborative resources (Github, Trello, Airtable, wikis?)
-* possibly financial sites (Patreon, Styipe, Paypal, OpenCollective, etc) although we probably don't want to be handling money until this is _way_ more reliable
+* possibly financial sites (Patreon, Stripe, Paypal, OpenCollective, etc) although we probably don't want to be handling money until this is _way_ more reliable
