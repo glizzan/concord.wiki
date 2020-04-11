@@ -11,7 +11,7 @@ Here's the plan for getting the site up and running:
 - add the ability to comment on things
 - add forum and post resources
 - put the site on Heroku
-- refactor stuff (mostly from kybern's views.py into concord, I think)
+- refactor stuff (mostly from kybern into concord, I think)
 - add template library
 
 Some of the additions/implementations will be in Kybern, some will be in Concord.  As I go, I will try to take notes on the basics of building a prototype that uses Concord as a backend.
