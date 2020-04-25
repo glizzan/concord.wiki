@@ -34,6 +34,10 @@
   * basic sortition/jury
   * complex/configured approvals (need an approval from someone in role X AND role y)
   * vote for options (instead of yes/no, vote for ABC)
+* New permissioned models:
+  * lists (if not done already)
+  * tables
+  * "policies"?
 * [Make a registered apps type helper](https://github.com/glizzan/glizzan-concord/issues/17)
 * [Misc permission updates](https://github.com/glizzan/glizzan-concord/issues/18)
 * Actually validate state_changes
