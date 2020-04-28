@@ -10,7 +10,7 @@ Here's the plan for getting the site up and running:
 - implement this UX and hook it up to backend
 - add forum and post resources
 - add the ability to comment on things
-- add email & confirmation to accounts (no notifications yet)
+- add email & confirmation to accounts plus maybe sign up code? (no notifications yet)
 - put the site on Heroku
 - refactor stuff (mostly from kybern into concord, I think)
 - add template library
