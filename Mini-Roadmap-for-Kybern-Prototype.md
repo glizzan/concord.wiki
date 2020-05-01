@@ -11,7 +11,7 @@ Here's the plan for getting the site up and running:
 - ~~add forum and post resources~~
 - add the ability to comment on things
 - add email & confirmation to accounts plus maybe sign up code? (no notifications yet)
-- put the site on Heroku
+- put the site on Heroku (switch to postgres since sqlite won't work on Heroku; set up tests to run on Github hooks and/or before pushing to production; make sure email works)
 - refactor stuff (mostly from kybern into concord, I think)
 
 Some of the additions/implementations will be in Kybern, some will be in Concord.  As I go, I will try to take notes on the basics of building a prototype that uses Concord as a backend.
