@@ -9,7 +9,7 @@ Here's the plan for getting the site up and running:
 - ~~design better UX base for core governance functions like changing permissions, roles, owners, etc~~
 - ~~implement this UX and hook it up to backend~~
 - ~~add forum and post resources~~
-- add the ability to comment on things
+- ~~add the ability to comment on things~~
 - add email & confirmation to accounts plus maybe sign up code? (no notifications yet)
 - put the site on Heroku (switch to postgres since sqlite won't work on Heroku; set up tests to run on Github hooks and/or before pushing to production; make sure email works)
 - refactor stuff (mostly from kybern into concord, I think)
