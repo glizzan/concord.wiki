@@ -10,8 +10,13 @@ Here's the plan for getting the site up and running:
 - ~~implement this UX and hook it up to backend~~
 - ~~add forum and post resources~~
 - ~~add the ability to comment on things~~
-- add email & confirmation to accounts plus maybe sign up code? (no notifications yet)
-- put the site on Heroku (switch to postgres since sqlite won't work on Heroku; set up tests to run on Github hooks and/or before pushing to production; make sure email works)
+- put site on server & make usable (see below)
 - refactor stuff (mostly from kybern into concord, I think)
 
-Some of the additions/implementations will be in Kybern, some will be in Concord.  As I go, I will try to take notes on the basics of building a prototype that uses Concord as a backend.
+##### put site on server & make usable
+- when registering for an account, include an email confirmation step
+- require a unique code during registration (so I can limit sign ups for now)
+- add change password stuff while we're at it
+- put site on Heroku (will need to switch from sqlite to postgres at this step, which means I'll have to stop destroying my databases, sadly; will probably also need to sign up for third party email service)
+- get those Kybern tests running so they can be part of deployment process
+- create and document steps for deployment to Heroku
