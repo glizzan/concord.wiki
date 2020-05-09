@@ -18,7 +18,7 @@ Here's the plan for getting the site up and running:
 - ~~require a unique code during registration~~
 - ~~add change password stuff while we're at it~~
 - ~~validate email address to make it unique~~
-- decide whether to restrict views by default to logged in users
+- ~~restrict most views to logged in users~~
 - put site on Heroku (will need to switch from sqlite to postgres at this step, which means I'll have to stop destroying my databases, sadly; will probably also need to sign up for third party email service)
 - get those Kybern tests running so they can be part of deployment process
 - create and document steps for deployment to Heroku
