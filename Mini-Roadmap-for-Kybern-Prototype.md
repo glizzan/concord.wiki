@@ -20,6 +20,7 @@ Here's the plan for getting the site up and running:
 - ~~add change password stuff while we're at it~~
 - ~~validate email address to make it unique~~
 - ~~restrict most views to logged in users~~
-- put site on Heroku (will need to switch from sqlite to postgres at this step, which means I'll have to stop destroying my databases, sadly; will probably also need to sign up for third party email service)
+- ~~switch kybern backend to postgres, switch to keeping migrations~~
 - get those Kybern tests running so they can be part of deployment process
+- put site on Heroku (will probably also need to sign up for third party email service)
 - create and document steps for deployment to Heroku
