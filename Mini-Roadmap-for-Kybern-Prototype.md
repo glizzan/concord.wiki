@@ -16,7 +16,7 @@ Here's the plan for getting the site up and running:
 ##### put site on server & make usable
 - ~~when registering for an account, include an email confirmation step~~
 - ~~require a unique code during registration~~
-- add change password stuff while we're at it
+- ~~add change password stuff while we're at it~~
 - validate email address to make it unique
 - decide whether to restrict views by default to logged in users
 - put site on Heroku (will need to switch from sqlite to postgres at this step, which means I'll have to stop destroying my databases, sadly; will probably also need to sign up for third party email service)
