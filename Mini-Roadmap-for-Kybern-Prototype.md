@@ -12,6 +12,7 @@ Here's the plan for getting the site up and running:
 - ~~add the ability to comment on things~~
 - put site on server & make usable (see below)
 - refactor stuff (mostly from kybern into concord, I think)
+- fix how members join groups (make separate display for it, but also give options beyond someone in the group adding them)
 
 ##### put site on server & make usable
 - ~~when registering for an account, include an email confirmation step~~
