@@ -15,7 +15,7 @@ Here's the plan for getting the site up and running:
 
 ##### put site on server & make usable
 - when registering for an account, include an email confirmation step
-- require a unique code during registration (so I can limit sign ups for now) (I think I'll need to override whatever django-registration's doing with the form, so I need to figure out what's handling that form and get it and, using super, add the 'check code' step.  oh also add code field to template obviously.)
+- ~~require a unique code during registration~~
 - add change password stuff while we're at it
 - decide whether to restrict views by default to logged in users
 - put site on Heroku (will need to switch from sqlite to postgres at this step, which means I'll have to stop destroying my databases, sadly; will probably also need to sign up for third party email service)
