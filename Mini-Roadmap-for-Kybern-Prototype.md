@@ -14,7 +14,7 @@ Here's the plan for getting the site up and running:
 - refactor stuff (mostly from kybern into concord, I think)
 
 ##### put site on server & make usable
-- when registering for an account, include an email confirmation step
+- ~~when registering for an account, include an email confirmation step~~
 - ~~require a unique code during registration~~
 - add change password stuff while we're at it
 - decide whether to restrict views by default to logged in users
