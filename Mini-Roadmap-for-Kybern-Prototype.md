@@ -11,6 +11,7 @@ Here's the plan for getting the site up and running:
 - ~~add forum and post resources~~
 - ~~add the ability to comment on things~~
 - put site on server & make usable (see below)
+- better user-facing errors for failed/waiting actions
 - refactor stuff (mostly from kybern into concord, I think)
 - fix how members join groups (make separate display for it, but also give options beyond someone in the group adding them)
 
@@ -23,7 +24,6 @@ Here's the plan for getting the site up and running:
 - ~~switch kybern backend to postgres, switch to keeping migrations~~
 - ~~get those Kybern tests running so they can be part of deployment process~~
 - fix http errors so in production it shows something nice (along with maybe an email to send errors to)
-- better user-facing errors for failed/waiting actions
 - switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
 - create separate settings for local & production
 - deploy to Heroku (see [guide 1](https://realpython.com/migrating-your-django-project-to-heroku/), [guide 2](https://tutorial-extensions.djangogirls.org/en/heroku/))
