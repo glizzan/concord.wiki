@@ -28,7 +28,7 @@ Here's the plan for getting the site up and running:
 - ~~set up third party email service~~
 - ~~set up domain name so it's kybern.org and not the heroku name~~
 - ~~set up https (WOW that's simple on heroku~~
-- fix http errors so in production it shows something nice (along with maybe an email to send errors to)
+- ~~fix http errors so in production it shows something nice (along with maybe an email to send errors to)~~
 - possibly add some fake people for people to use?
 - document steps for deployment to Heroku in readme or wiki
 
