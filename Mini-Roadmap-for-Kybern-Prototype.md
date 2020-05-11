@@ -27,6 +27,7 @@ Here's the plan for getting the site up and running:
 - create separate settings for local & production
 - deploy to Heroku (see [guide 1](https://realpython.com/migrating-your-django-project-to-heroku/), [guide 2](https://tutorial-extensions.djangogirls.org/en/heroku/))
 - set up third party email service
+- set up https (this may suck)
 - fix http errors so in production it shows something nice (along with maybe an email to send errors to)
 - set up domain name so it's kybern.org and not the heroku name
 - document steps for deployment to Heroku in readme or wiki
