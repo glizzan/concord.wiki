@@ -12,7 +12,7 @@ Here's the plan for getting the site up and running:
 - ~~add the ability to comment on things~~
 - ~~put site on server & make usable (see below)~~
 - ~~better user-facing errors for failed/waiting actions~~
-- reject approval seems broken.  maybe do a test for interacting with approval actions?  and then in doing it, explore what's going wrong and get it to work
+- ~~fix approval issues [Done](https://github.com/glizzan/kybern/pull/10)~~
 - fix how members join groups https://github.com/glizzan/kybern/issues/9
 - fix comment permissions https://github.com/glizzan/kybern/issues/5
 - expose foundational permission and governing permission to user https://github.com/glizzan/kybern/issues/8
