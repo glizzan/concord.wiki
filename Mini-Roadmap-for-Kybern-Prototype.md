@@ -10,10 +10,14 @@ Here's the plan for getting the site up and running:
 - ~~implement this UX and hook it up to backend~~
 - ~~add forum and post resources~~
 - ~~add the ability to comment on things~~
-- put site on server & make usable (see below)
-- better user-facing errors for failed/waiting actions
+- ~~put site on server & make usable (see below)~~
+- ~~better user-facing errors for failed/waiting actions~~
+- reject approval seems broken.  maybe do a test for interacting with approval actions?  and then in doing it, explore what's going wrong and get it to work
+- fix how members join groups https://github.com/glizzan/kybern/issues/9
+- fix comment permissions https://github.com/glizzan/kybern/issues/5
+- expose foundational permission and governing permission to user https://github.com/glizzan/kybern/issues/8
+- think through metapermissions from a user perspective
 - refactor stuff (mostly from kybern into concord, I think)
-- fix how members join groups (make separate display for it, but also give options beyond someone in the group adding them)
 
 ##### put site on server & make usable
 - ~~when registering for an account, include an email confirmation step~~
@@ -29,8 +33,7 @@ Here's the plan for getting the site up and running:
 - ~~set up domain name so it's kybern.org and not the heroku name~~
 - ~~set up https (WOW that's simple on heroku~~
 - ~~fix http errors so in production it shows something nice (along with maybe an email to send errors to)~~
-- possibly add some fake people for people to use?
-- document steps for deployment to Heroku in readme or wiki
 
 **Lower priority**
 - switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
+- document how to deploy to Heroku
