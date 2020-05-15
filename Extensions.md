@@ -1,6 +1,6 @@
 ### Conditions to Add
 
-* a condition where the result of it (such as the winner of a poll) is used by the action that triggered the condition
+* a condition where the result of it (such as the winner of a poll) is used by the action that triggered the condition - useful, for instance, in implementing "vote for governor" type processes
 * various kinds of [sortition](https://en.wikipedia.org/wiki/Sortition)
 * [liquid democracy](https://en.wikipedia.org/wiki/Liquid_democracy)
 * [quadratic voting](https://www.bloomberg.com/news/articles/2019-05-01/a-new-way-of-voting-that-makes-zealotry-expensive) 
