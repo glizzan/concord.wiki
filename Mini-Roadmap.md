@@ -1,5 +1,22 @@
 _Note: this page overlaps with the [Technical Roadmap](https://github.com/glizzan/glizzan-concord/wiki/Technical-Roadmap)._
 
+## Mini Roadmap 2: Basic Improvements
+
+- fix how members join groups https://github.com/glizzan/kybern/issues/9
+- fix comment permissions https://github.com/glizzan/kybern/issues/5
+- expose foundational permission and governing permission to user https://github.com/glizzan/kybern/issues/8
+- think through metapermissions from a user perspective
+- refactor stuff (mostly from kybern into concord, I think)
+
+**Lower priority**
+- switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
+- document how to deploy to Heroku
+
+
+# Past Mini Roadmaps
+
+## 1: Get the site up and running 
+
 "Kybern" is the governance-focused user-facing website which is meant primarily to expose the core functionality of Concord as well as provide helpful functionality for users that specifically want governance help.
 
 Here's the plan for getting the site up and running:
@@ -13,11 +30,6 @@ Here's the plan for getting the site up and running:
 - ~~put site on server & make usable (see below)~~
 - ~~better user-facing errors for failed/waiting actions~~
 - ~~fix approval issues [Done](https://github.com/glizzan/kybern/pull/10)~~
-- fix how members join groups https://github.com/glizzan/kybern/issues/9
-- fix comment permissions https://github.com/glizzan/kybern/issues/5
-- expose foundational permission and governing permission to user https://github.com/glizzan/kybern/issues/8
-- think through metapermissions from a user perspective
-- refactor stuff (mostly from kybern into concord, I think)
 
 ##### put site on server & make usable
 - ~~when registering for an account, include an email confirmation step~~
@@ -34,6 +46,3 @@ Here's the plan for getting the site up and running:
 - ~~set up https (WOW that's simple on heroku~~
 - ~~fix http errors so in production it shows something nice (along with maybe an email to send errors to)~~
 
-**Lower priority**
-- switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
-- document how to deploy to Heroku
