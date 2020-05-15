@@ -1,60 +1,27 @@
-# Three Month Roadmap
+This page contains our best sense, right now, of where the project is going.  You can use the links below to learn more detail about specific goals.  This roadmap is focused on the technical site of the project (goals related to consulting, research, education, etc are not recorded here).
 
-### Milestones
+For more detailed info about our near-term goals, see the [mini roadmap](https://github.com/glizzan/glizzan-concord/wiki/Mini-Roadmap-for-Kybern-Prototype).  
 
-* [Improve UX for Concord-specific features (roles, permissions, conditions, etc)](https://github.com/glizzan/glizzan-concord/milestone/1)
-* ~~[Create templating system](https://github.com/glizzan/glizzan-concord/milestone/2)~~
-* [Create basic accounts](https://github.com/glizzan/glizzan-concord/milestone/3)
-* [Create basic comments](https://github.com/glizzan/glizzan-concord/milestone/4)
-* [Add basic integrations](https://github.com/glizzan/glizzan-concord/milestone/5)
+### In the next six months
 
-### Issues (excluding issues assigned to milestones)
+* Obtain funding to continue developing Concord, Kybern, and possibly additional sites.
+* Develop one or two high-priority third-party integrations.
+* Add at least one or two more conditions from the [conditions to add](https://github.com/glizzan/glizzan-concord/wiki/Extensions#conditions-to-add) list.
+* Get the template library up and running.
+* Add "lists" and/or "tables" and/or "policies" as a permissioned model to Kybern (and probably also Concord).
 
-* ~~[Extend permissions system to include "read" / "view" permissions](https://github.com/glizzan/glizzan-concord/issues/14)~~
-* [Important permissions update](https://github.com/glizzan/glizzan-concord/issues/19)
-* [Add forum and post resources](https://github.com/glizzan/glizzan-concord/issues/12)
-* [Add policies resources](https://github.com/glizzan/glizzan-concord/issues/13)
-* [Update roles](https://github.com/glizzan/glizzan-concord/issues/21)
+### In the next year
 
-### Other 
+* Develop at least one custom site in addition to Kybern.  High priority sites include:
+  * a misinformation-focused website
+  * a website for sharing scientific research
+  * websites aimed at helping "actual governments" govern
+* Hire consultants or full-time employees to improve UX design, security, performance, and accessibility.
+* Add at least one or two more conditions from the [conditions to add](https://github.com/glizzan/glizzan-concord/wiki/Extensions#conditions-to-add) list.
+* Enable "nested" and "federated" communities.
 
-* Misc technical debt:
-  * refactor out forms (might want to delete it entirely, leaving a link to it in version control, or put it in another branch and then delete it)
-  * fix git history to get rid of the 600,000 additions (largely here but maybe elsewhere)
-  * change “governor” to “steward” and “owner” to something less property-evoking  
+### In the next five years
 
-# Six Month Roadmap
-
-* Improve performance
-  * set up performance tests at scale, possibly with generated data
-  * [Fix conditions_check method on actions model](https://github.com/glizzan/glizzan-concord/issues/16)
-* New integrations: third party payment platform(s) - patreon, opencollective, stripe, etc
-* New conditionals:
-  * supermajority (configurable - 2/3, 3/4, 90%, etc)
-  * basic sortition/jury
-  * complex/configured approvals (need an approval from someone in role X AND role y)
-  * vote for options (instead of yes/no, vote for ABC)
-* New permissioned models:
-  * lists (if not done already)
-  * tables
-  * "policies"?
-* [Make a registered apps type helper](https://github.com/glizzan/glizzan-concord/issues/17)
-* [Misc permission updates](https://github.com/glizzan/glizzan-concord/issues/18)
-* Actually validate state_changes
-* [Rethink clients](https://github.com/glizzan/glizzan-concord/issues/20)
-* add “note” or “explanation” field to all actions (possibly obviated by comments on actions?)
-* Misc technical debt:
-  * once the action that provokes a condition is resolved, you shouldn’t be able to update the condition
-  * need a new way to limit owners of PermissionedModel to communities
-  * make BaseStateChange into an explicit abstract base class, so subclasses *have* to implement validate and implement methods
-
-# Twelve Month Roadmap
-
-* Enable "nested" and "federated" communities
-* New conditionals - time to tackle some more complex options:
-  * liquid democracy
-  * ranked choice voting
-* Allow users to merge templates into existing structure (rather than having all templates be applied “greenfield”)
-* Misc technical debt:
-  * I thought I did the work so adding an owner role adds to all roles, adding an owner adds to all members, etc.; should confirm or stop assuming.
-  * Do sweep of the Concord repo and handle all remaining BUG:, FIXME:, HACK:, or move to issue tracker (once this is done, no more use of BUG:, FIXME:, HACK:, etc.)
+* Improve re-usability of Concord such that it's relatively easy to build custom sites, and we can work with external partners to build them (we're as-yet undecided about licensing for Concord, so the legal form this takes is up in the air, but we do know that external usage is a core goal).
+* Develop a marketplace or library for extensions, so people can build them as needed, and re-use them within sites (perhaps in the style of Wordpress plugins).
+* Improve mobile versions of Kybern (and in-built support for mobile in Concord).
