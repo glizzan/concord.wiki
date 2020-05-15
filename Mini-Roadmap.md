@@ -2,15 +2,31 @@ _Note: this page overlaps with the [Technical Roadmap](https://github.com/glizza
 
 ## Mini Roadmap 2: Basic Improvements
 
-- fix how members join groups https://github.com/glizzan/kybern/issues/9
-- fix comment permissions https://github.com/glizzan/kybern/issues/5
-- expose foundational permission and governing permission to user https://github.com/glizzan/kybern/issues/8
-- think through metapermissions from a user perspective
-- refactor stuff (mostly from kybern into concord, I think)
+User experience:
 
-**Lower priority**
-- switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
-- document how to deploy to Heroku
+- change how members join groups [#9](https://github.com/glizzan/kybern/issues/9)
+- expose foundational permission and governing permission to user [#8](https://github.com/glizzan/kybern/issues/8)
+- expose "edit group" and "delete group" functionality
+- misc permissions stuff:
+  - think through metapermissions from a user perspective
+  - enforce view permissions consistently
+  - plus the stuff listed here [#19](https://github.com/glizzan/glizzan-concord/issues/19)
+- improve roles [#21](https://github.com/glizzan/glizzan-concord/issues/21)
+- minor:
+  - fix comment permissions [#5](https://github.com/glizzan/kybern/issues/5)
+  - fix error when group name has an apostrophe [Kybern #6](https://github.com/glizzan/kybern/issues/6)
+
+Developer experience:
+
+- refactor stuff, largely from Kybern into Concord (see [#33](https://github.com/glizzan/glizzan-concord/issues/33))
+- improve documentation & hygiene (see [#30](https://github.com/glizzan/glizzan-concord/issues/30), [#31](https://github.com/glizzan/glizzan-concord/issues/31) plus general improvement of documentation)
+- possibly rethink clients? I don't love them but they're ok I guess (see [#20](https://github.com/glizzan/glizzan-concord/issues/20))
+- once the action that provokes a condition is resolved, you shouldn’t be able to update the condition
+- minor:
+  - document how to deploy to Heroku
+  - switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
+  - remove forms from concord (might want to delete it entirely, leaving a link to it in version control, or put it in another branch, or something?)
+  - do sweep of the Concord repo and handle all remaining BUG:, FIXME:, HACK:, or move them to the issue tracker (once this is done, no more use of BUG:, FIXME:, HACK:, etc.)
 
 
 # Past Mini Roadmaps
