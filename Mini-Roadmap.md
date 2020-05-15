@@ -22,6 +22,7 @@ Developer experience:
 - improve documentation & hygiene (see [#30](https://github.com/glizzan/glizzan-concord/issues/30), [#31](https://github.com/glizzan/glizzan-concord/issues/31) plus general improvement of documentation)
 - possibly rethink clients? I don't love them but they're ok I guess (see [#20](https://github.com/glizzan/glizzan-concord/issues/20))
 - once the action that provokes a condition is resolved, you shouldn’t be able to update the condition
+- Determine criteria for including resources in Concord vs in extensions.  Right now only comments are there, but theoretically people shouldn't have to-re-implement forums & posts either.  Other options for core Concord resources are lists/tables/policies.
 - minor:
   - document how to deploy to Heroku
   - switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
