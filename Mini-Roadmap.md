@@ -12,6 +12,7 @@ User experience:
   - enforce view permissions consistently
   - plus the stuff listed here [#19](https://github.com/glizzan/glizzan-concord/issues/19)
 - improve roles [#21](https://github.com/glizzan/glizzan-concord/issues/21)
+- most (all?) of [these appearance improvements](https://github.com/glizzan/glizzan-concord/issues/24)
 - minor:
   - fix comment permissions [#5](https://github.com/glizzan/kybern/issues/5)
   - fix error when group name has an apostrophe [Kybern #6](https://github.com/glizzan/kybern/issues/6)
