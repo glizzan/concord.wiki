@@ -15,7 +15,7 @@ User experience:
 - most (all?) of [these appearance improvements](https://github.com/glizzan/glizzan-concord/issues/24)
 - minor:
   - fix comment permissions [#5](https://github.com/glizzan/kybern/issues/5)
-  - fix error when group name has an apostrophe [Kybern #6](https://github.com/glizzan/kybern/issues/6)
+  - ~~fix error when group name has an apostrophe [Kybern #6](https://github.com/glizzan/kybern/issues/6)~~
 
 Developer experience:
 
