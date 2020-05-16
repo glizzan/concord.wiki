@@ -9,6 +9,8 @@ For more detailed info about our near-term goals, see the [mini roadmap](https:/
 * Add at least one or two more conditions from the [conditions to add](https://github.com/glizzan/glizzan-concord/wiki/Extensions#conditions-to-add) list.
 * Get the template library up and running.
 * Add "lists" and/or "tables" and/or "policies" as a permissioned model to Kybern (and probably also Concord).
+* Add (optional) ability to expose data via API.
+* Add notifications, which can be sent as email or kept on site.
 
 ### In the next year
 
