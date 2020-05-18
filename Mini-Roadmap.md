@@ -5,8 +5,8 @@ _Note: this page overlaps with the [Technical Roadmap](https://github.com/glizza
 User experience:
 
 - change how members join groups [#9](https://github.com/glizzan/kybern/issues/9)
-- expose foundational permission and governing permission to user [#8](https://github.com/glizzan/kybern/issues/8)
-- expose "edit group" and "delete group" functionality
+- ~~expose foundational permission and governing permission to user [#8](https://github.com/glizzan/kybern/issues/8)~~
+- ~~expose "edit group" and "delete group" functionality~~
 - misc permissions stuff:
   - think through metapermissions from a user perspective
   - enforce view permissions consistently
