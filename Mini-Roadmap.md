@@ -26,6 +26,7 @@ Developer experience:
 - Determine criteria for including resources in Concord vs in extensions.  Right now only comments are there, but theoretically people shouldn't have to-re-implement forums & posts either.  Other options for core Concord resources are lists/tables/policies.
 - Need to figure out how to archive actions, both for performance reasons and because delete actions lose their targets.
 - minor:
+  - fix linting in Kybern so tests pass
   - document how to deploy to Heroku
   - switch from CDNs to locally hosted staticfiles (will hopefully be able to use [whitenoise](https://devcenter.heroku.com/articles/django-assets) rather than s3 on heroku)
   - remove forms from concord (might want to delete it entirely, leaving a link to it in version control, or put it in another branch, or something?)
