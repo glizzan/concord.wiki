@@ -7,6 +7,7 @@ User experience:
 - change how members join groups [#9](https://github.com/glizzan/kybern/issues/9)
 - ~~expose foundational permission and governing permission to user [#8](https://github.com/glizzan/kybern/issues/8)~~
 - ~~expose "edit group" and "delete group" functionality~~
+- create a "leave this group" functionality
 - misc permissions stuff:
   - think through metapermissions from a user perspective
   - enforce view permissions consistently
