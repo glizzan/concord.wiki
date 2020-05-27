@@ -4,6 +4,10 @@ This page contains information that should be incorporated into the documentatio
 
 More generally, what happens if the permission or condition_template is changed *after* an action passes a permission, hits a condition template, and generates a condition?
 
-Because the action goes through the *absolute current* permissions pipeline each time it's tested, actual condition items generated, such as invitations to approve/reject, will become invalid.  Once they're successfully resolved (or even in some cases just updated), they trigger the action to try again, but upon trying again the action no longer successfully passes through the permissions pipeline (or if it does, it does so for different reasons) and/or it no longer has a condition item which matches the condition_template set on the action, so a new one is generated.
+The answer is different if the permission changes and if the condition_template changes.  This is because currently, the action being re-run will get the *absolute current* permissions but may get old conditions.
 
-For our invitation example, this means that when the invited user approves, resolving the ApproveCondition, the AddMember action is triggered to try again.  But the actor associated with the AddMember position likely no longer has the action, unless they were, for example, a Governor.
+If the permission changes, and the action no gets far enough in the permissions pipeline to trigger a conditional (say, because the actor no longer has any type of permission) then the action will fail.
+
+If the permission stays the same or changes in a way that still triggers a condition, then the action will pass, because the system checks for the condition by pk of action, so it will find the condition associated with the action and see whether it passes.
+
+We may want to change get_or_create_condition to look for a condition item that matches the condition_template's type and configuration, as the behavior above is confusingly inconsistent.  However, for our invitation example, the answer is actually consistent - the invitation is always invalid, because "anyone can ask" and "anyone can join" both configure the AddMember permission to require self-only - that is, actors can only add themselves, and so the action which triggers the invite (where an actor adds the invitee) will not pass.  And of course "no new members can join" will also not allow AddMember to pass.  The only way an invitation might still work is if the original action was created by someone with a governing permission.
