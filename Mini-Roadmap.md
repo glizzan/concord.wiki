@@ -9,8 +9,9 @@ User experience:
 - ~~expose "edit group" and "delete group" functionality~~
 - create a "leave this group" functionality
 - misc permissions stuff:
-  - think through metapermissions from a user perspective
+  - set up infrastructure to check user permissions and only show actions the user can do
   - enforce view permissions consistently
+  - think through metapermissions from a user perspective
   - plus the stuff listed here [#19](https://github.com/glizzan/glizzan-concord/issues/19)
 - improve roles [#21](https://github.com/glizzan/glizzan-concord/issues/21)
 - most (all?) of [these appearance improvements](https://github.com/glizzan/glizzan-concord/issues/24)
