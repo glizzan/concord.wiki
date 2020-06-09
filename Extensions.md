@@ -23,3 +23,7 @@
 * ordered lists (is this essentially "policies" or "codes" or are those different?)
 * tables
 * way down the line: content display/management algorithms?
+
+### Misc Features
+
+* "forking" of communities & community resources
