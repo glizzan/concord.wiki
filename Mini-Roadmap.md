@@ -23,10 +23,12 @@ Developer experience:
 
 - refactor stuff, largely from Kybern into Concord (see [#33](https://github.com/glizzan/glizzan-concord/issues/33))
 - improve documentation & hygiene (see [#30](https://github.com/glizzan/glizzan-concord/issues/30), [#31](https://github.com/glizzan/glizzan-concord/issues/31) plus general improvement of documentation)
-- possibly rethink clients? I don't love them but they're ok I guess (see [#20](https://github.com/glizzan/glizzan-concord/issues/20))
+- refresh type hints and include type checking in tests 
+- set up [logging](https://github.com/glizzan/glizzan-concord/issues/28)
+- [update how validation works](https://github.com/glizzan/glizzan-concord/issues/52)
 - once the action that provokes a condition is resolved, you shouldn’t be able to update the condition
+- figure out how to archive actions, both for performance reasons and because delete actions lose their targets.
 - Determine criteria for including resources in Concord vs in extensions.  Right now only comments are there, but theoretically people shouldn't have to-re-implement forums & posts either.  Other options for core Concord resources are lists/tables/policies.
-- Need to figure out how to archive actions, both for performance reasons and because delete actions lose their targets.
 - minor:
   - fix linting in Kybern so tests pass
   - document how to deploy to Heroku
