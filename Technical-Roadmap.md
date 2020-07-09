@@ -1,6 +1,6 @@
 This page contains our best sense, right now, of where the project is going.  You can use the links below to learn more detail about specific goals.  This roadmap is focused on the technical site of the project (goals related to consulting, research, education, etc are not recorded here).
 
-For more detailed info about our near-term goals, see the [mini roadmap](https://github.com/glizzan/glizzan-concord/wiki/Mini-Roadmap-for-Kybern-Prototype).  
+For more detailed info about our near-term goals, see the milestones for [Concord](https://github.com/glizzan/glizzan-concord/milestones) and [Kybern](https://github.com/glizzan/kybern/milestones).
 
 ### In the next six months
 
