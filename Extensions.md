@@ -1,5 +1,6 @@
 ### Conditions to Add
 
+* a simple "time" condition where you just have to wait for 24 hours, etc to elapse - no interaction necessary
 * a condition where the result of it (such as the winner of a poll) is used by the action that triggered the condition - useful, for instance, in implementing "vote for governor" type processes
 * various kinds of [sortition](https://en.wikipedia.org/wiki/Sortition)
 * [liquid democracy](https://en.wikipedia.org/wiki/Liquid_democracy)
