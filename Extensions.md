@@ -20,8 +20,9 @@
 ### Permissioned Models & Model Sets
 
 * Q&A interface
-* unordered lists
-* ordered lists (is this essentially "policies" or "codes" or are those different?)
+* <s>list</s>
+* table
+* policies (nested ordered list)
 * tables
 * very basic "to do list" or "task management"
 * way down the line: content display/management algorithms?
