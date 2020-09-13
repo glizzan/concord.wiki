@@ -23,6 +23,7 @@
 * unordered lists
 * ordered lists (is this essentially "policies" or "codes" or are those different?)
 * tables
+* very basic "to do list" or "task management"
 * way down the line: content display/management algorithms?
 
 ### Misc Features
