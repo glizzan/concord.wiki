@@ -9,6 +9,8 @@
 * [STAR voting](http://electionscience.github.io/vse-sim/VSEbasic/)
 * [3-2-1 voting](http://electionscience.github.io/vse-sim/VSEbasic/)
 * [range voting](https://www.rangevoting.org/)
+* [approval voting](http://electionscience.github.io/vse-sim/VSEbasic/)
+* [conviction voting](https://blog.ceramic.network/trust-minimized-off-chain-conviction-voting/)
 * either extend the existing simple majority vote condition to include more configurations (quorum, setting supermajorities) or they should be multiple condition types
 * either the approval condition needs to be extended to allow more complexity (for instance, needs an approval from someone in role X and actor Y), or they should be multiple condition types
 * random (like, literally random, not sortition aka random selection of decision-maker; though I can't think of a case where we'd want this - but yeah, a filter condition that literally randomly succeeds or fails)
@@ -21,14 +23,17 @@
 
 ### Permissioned Models & Model Sets
 
-* Q&A interface
-* <s>list</s>
-* table
 * policies (nested ordered list)
-* tables
+* <s>list</s>
+* <s>simple document</s>
+* Q&A interface
+* tables or other "linked objects" type field (don't reinvent airtable though)
+* wikis
 * very basic "to do list" or "task management"
-* way down the line: content display/management algorithms?
+* something related to "evaluations"?
+* way down the line: content display/management algorithms? so you can have something like community feeds?
 
 ### Misc Features
 
 * "forking" of communities & community resources
+* nested subcommunities & federations of communities
