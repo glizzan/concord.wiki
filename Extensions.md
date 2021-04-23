@@ -15,12 +15,6 @@
 * either the approval condition needs to be extended to allow more complexity (for instance, needs an approval from someone in role X and actor Y), or they should be multiple condition types
 * random (like, literally random, not sortition aka random selection of decision-maker; though I can't think of a case where we'd want this - but yeah, a filter condition that literally randomly succeeds or fails)
 
-### Third Party Integrations
-
-* social media websites (Twitter, Facebook, maybe Mastodon)
-* collaborative resources (Github, Trello, Airtable, wikis?)
-* possibly financial sites (Patreon, Stripe, Paypal, OpenCollective, etc) although we probably don't want to be handling money until this is _way_ more reliable
-
 ### Permissioned Models & Model Sets
 
 * policies (nested ordered list)
